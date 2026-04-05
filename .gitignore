@@ -1,0 +1,34 @@
+# Node / web
+node_modules/
+.next/
+dist/
+build/
+.turbo/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Logs and local databases
+*.log
+*.db
+*.sqlite3
+
+# OS files
+.DS_Store
+
+# App-specific generated artifacts
+apps/web/node_modules/
+apps/web/.next/
+apps/api/memarai.db
+data/chroma/
+data/workspaces/

@@ -1,0 +1,38 @@
+# Web framework
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-multipart==0.0.20
+
+# Auth
+python-jose[cryptography]==3.3.0
+bcrypt==4.2.1
+email-validator==2.2.0
+
+# Settings & validation
+pydantic==2.7.4
+pydantic-settings==2.7.0
+python-dotenv==1.0.1
+
+# Database
+sqlalchemy==2.0.36
+psycopg2-binary==2.9.10
+alembic==1.14.0
+
+# LangChain ecosystem
+langchain==0.3.13
+langchain-community==0.3.13
+langchain-groq==0.2.0
+
+# LlamaIndex — PDF parsing and chunking only
+llama-index-core==0.11.23
+llama-index-readers-file==0.2.2
+
+# PDF parsing (constrained by llama-index-readers-file)
+
+# Vector store
+chromadb==0.5.23
+
+# Knowledge graph
+networkx==3.4.2
+
+pypdf>=4.0.1,<5.0.0
